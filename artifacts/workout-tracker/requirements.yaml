@@ -1,0 +1,20 @@
+packages:
+  "recharts": "For rendering beautiful workout statistics and progress charts"
+  "framer-motion": "For page transitions and interactive micro-animations"
+  "date-fns": "For readable date formatting in history and charts"
+  "clsx": "For merging tailwind classes conditionally"
+  "tailwind-merge": "For resolving tailwind class conflicts"
+  "lucide-react": "For beautiful consistent icons"
+
+images:
+  - path: "artifacts/workout-tracker/public/images/hero-bg.png"
+    description: "Dark, moody, high-contrast abstract background with subtle neon green and electric blue lighting, conveying a professional and energetic fitness atmosphere."
+    aspect_ratio: "16:9"
+  - path: "artifacts/workout-tracker/public/images/empty-history.png"
+    description: "Abstract 3D illustration of a glowing neon dumbbell on a dark elegant pedestal, signaling an empty state for workouts."
+    aspect_ratio: "1:1"
+
+notes:
+  - Using generated hooks from @workspace/api-client-react
+  - Rest timer runs entirely locally
+  - Active workout state uses localStorage to survive refreshes, pushing to API upon workout completion

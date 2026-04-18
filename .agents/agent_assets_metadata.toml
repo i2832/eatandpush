@@ -1,0 +1,14 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "XtQiB4l1ANSIVfh5vXp1Z"
+uri = "file://irontrack.zip"
+type = "unspecified"
+title = "IRONTRACK — исходный код (архив)"
+
+[[outputs]]
+id = "6HNrhGnyJ0eTEvjENvEIx"
+uri = "file://irontrack.tar.gz"
+type = "unspecified"
+title = "IRONTRACK — исходный код"
